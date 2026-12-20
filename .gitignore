@@ -1,0 +1,8 @@
+/.ipynb_checkpoints
+/.venv
+/default.tiff
+/images
+/processed
+/processor.ipynb
+/processor.py
+/rawpy_processor.py
